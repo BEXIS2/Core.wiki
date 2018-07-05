@@ -1,5 +1,5 @@
 ### Issue
-The application is not able to find the database with the name "DATABASE"
+The application is not able to find the database with the name "DATABASE-NAME"
 
 ### Solutions
 1. Update the connectionstring in the web.config
