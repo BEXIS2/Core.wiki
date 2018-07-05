@@ -1,1 +1,1 @@
-Welcome to the Core wiki!
+[Errors for Developer](https://github.com/BEXIS2/Core/wiki/Errors-for-Developers)
