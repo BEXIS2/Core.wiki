@@ -1,1 +1,1 @@
-[Obstacles for Developer](https://github.com/BEXIS2/Core/wiki/Errors-for-Developers)
+[Obstacles for Developer](https://github.com/BEXIS2/Core/wiki/Obstacles-for-Developers)
