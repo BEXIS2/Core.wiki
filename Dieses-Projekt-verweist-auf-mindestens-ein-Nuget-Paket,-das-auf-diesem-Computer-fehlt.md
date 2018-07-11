@@ -5,3 +5,6 @@
 
 3. clear Nuget cache in Visual studio
 	-> visual studio options/ nuget package manager / General -> Clear All NuGet Caches
+
+4. Restart Visual Studio
+
