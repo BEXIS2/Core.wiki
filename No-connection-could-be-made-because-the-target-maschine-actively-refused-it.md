@@ -4,4 +4,4 @@
 
 ### Solution:
 
-1. Check port number from your postgres and the port number in the weg config in the connection.
+1. Check port number from your postgres and the port number in the weg config in the connection string.
