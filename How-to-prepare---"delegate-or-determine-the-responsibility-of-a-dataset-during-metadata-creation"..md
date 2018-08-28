@@ -43,16 +43,32 @@
 **Mapping** 
 >For each metadata structure there must be a mapping between the person or person type in the metadata structure with the party type for a person in the system. For the initial metadata structures the mapping exist but for new one the mapping needs to be done.
 
-How to Map -> Link to Manual ...
+[How to Map -> Link to Manual ...]
 
-EXAMPLE for the ABCD Schema
+[Example for the ABCD Schema]
 
-> the basic person type in ABCD Schema is call **MicroAgentP** and the System Person Type from the party management is called **Person**. After 
+> the basic person type in ABCD Schema is call **MicroAgentP** and the system person type from the party management is called **Person**. 
 
-[ScreenShot Mapping Person and MicroAgentP]
+[Screenshot Mapping Person and MicroAgentP]
 
+> in the system there is a relationship with the name **owner**. This relationship needs to map a person in the metadata structure but **not to a type**.
 
+>e.g. In the ABCD Schema there is an **owner** node with a child called **person** and this person has an attribute **full name**.
 
+[Screenshot of the metadata form where the owner is shown with the person node and the fullname attr]
+
+[Example of a owner mapping]
 
 ***
-**Entering data in the metadata form**
+**Entering data in the metadata form for testing**
+
+1. Create a dataset with a metadata structure that is prepared with the mapping.
+2. Try to enter a name of a person into the name field of the owner.
+3. If there is a party in the system, then a autocomplete should have a selection of persons.
+4. select one person form the autocomplete dropdown.
+5. Save the dataset
+
+-> test data in database
+-> login with the user that you have entered and try to see the data
+
+ 
