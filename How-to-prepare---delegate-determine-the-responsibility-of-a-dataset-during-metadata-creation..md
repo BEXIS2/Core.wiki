@@ -6,6 +6,8 @@
 
 1. Party type for a person in the system
 
+
+
 `<PartyType Name="Person" >`\
 			`<Attribute Name="FirstName" DisplayName="First Name" type="String" isValueOptional="false" isMain="true"/>`\
 			`<Attribute Name="LastName" DisplayName="Last Name" isValueOptional="false" isMain="true" />`\
@@ -30,7 +32,7 @@
 `<Attribute Name="Name" type="String" isValueOptional="true" />`\
 `</PartyType>`
 
-3. and a party releationship type
+3. and a party relationship type
 
 `<PartyRelationshipType Name="Owner" IndicatesHierarchy="false" >`\
 			`<PartyTypesPairs>`\
