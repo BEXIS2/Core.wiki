@@ -1,12 +1,10 @@
-### Requierments
+### Requirements
 
 ***
-
-**The PartyType.xml (worspace/BAM/PartyType.xml) need to have three important nodes.**
+**Party Management**
+>In the **workspace/BAM** folder, there is a **PartyType.xml** document that describes the parties in the system. (e.g. person, institute, project, group). The PartyType.xml (worspace/BAM/PartyType.xml) need to have three important nodes.
 
 1. Party type for a person in the system
-
-
 
 `<PartyType Name="Person" >`\
 			`<Attribute Name="FirstName" DisplayName="First Name" type="String" isValueOptional="false" isMain="true"/>`\
@@ -42,3 +40,19 @@
 
 
 ***
+**Mapping** 
+>For each metadata structure there must be a mapping between the person or person type in the metadata structure with the party type for a person in the system. For the initial metadata structures the mapping exist but for new one the mapping needs to be done.
+
+How to Map -> Link to Manual ...
+
+EXAMPLE for the ABCD Schema
+
+> the basic person type in ABCD Schema is call **MicroAgentP** and the System Person Type from the party management is called **Person**. After 
+
+[ScreenShot Mapping Person and MicroAgentP]
+
+
+
+
+***
+**Entering data in the metadata form**
