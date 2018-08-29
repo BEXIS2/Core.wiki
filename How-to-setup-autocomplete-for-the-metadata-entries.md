@@ -1,4 +1,4 @@
-### Introduction
+### Goal
 
 > This page will describe, how to setup autocomplete for the metadata entries. The result should looks like this.
 
@@ -8,7 +8,7 @@
 
 
 ***
-### Basics
+### Introduction
 
 The BEXIS 2 there are **parties** to manage all kinds of entities such as people, organizations, projects etc.
 This parties are configureable in a **partyTypes.xml** document in the **workspace/BAM** folder.
@@ -19,5 +19,8 @@ This parties are configureable in a **partyTypes.xml** document in the **workspa
 
 
 ***
+### Workflow
 
 
+***
+### Test
