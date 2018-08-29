@@ -6,38 +6,16 @@
 
 1. Party type for a person in the system
 
-`<PartyType Name="Person" >`\
-			`<Attribute Name="FirstName" DisplayName="First Name" type="String" isValueOptional="false" isMain="true"/>`\
-			`<Attribute Name="LastName" DisplayName="Last Name" isValueOptional="false" isMain="true" />`\
-			`<Attribute Name="EMail" type="String" />`\
-			`<Attribute Name="Phone" type="String" />`\
-			`<Attribute Name="Mobile" type="String" />`\
-			`<Attribute Name="Fax" type="String" />`\
-			`<Attribute Name="Street" type="String" />`\
-			`<Attribute Name="ZipCode" type="String" />`\
-			`<Attribute Name="City" type="String" />`\
-			`<Attribute Name="Country" type="String" />`\
-			`<Attribute Name="Website" type="String" />`\
-			`<Attribute Name="ORCID" type="String" condition="[Fax]==324" />`\
-			`<Attribute Name="VIAF" type="String" />`\
-		`</PartyType>`
+![Party type person](https://github.com/BEXIS2/Documents/blob/master/Images/Wiki/v2.12/BAM/PartyType_Person.PNG)
 
 
 2. there must be a dataset party type
 
-`<PartyType Name="Dataset" SystemType="true" >`\
-`<Attribute Name="Id" type="String" isValueOptional="false" isMain="true" isUnique="true"/>`\
-`<Attribute Name="Name" type="String" isValueOptional="true" />`\
-`</PartyType>`
+![Party type dataset](https://github.com/BEXIS2/Documents/blob/master/Images/Wiki/v2.12/BAM/PartyType_Dataset.PNG)
 
 3. and a party relationship type
 
-`<PartyRelationshipType Name="Owner" IndicatesHierarchy="false" >`\
-			`<PartyTypesPairs>`\
-				`<PartyTypesPair SourceType="Person" TargetType="Dataset" Title="Owner" PermissionsTemplate="Download, Write,delete ,Grant"/>`\
-			`</PartyTypesPairs>`\
-		`</PartyRelationshipType>`
-
+![Party relationship type owner](https://github.com/BEXIS2/Documents/blob/master/Images/Wiki/v2.12/BAM/PartyRelationshipType_Owner.PNG)
 
 ***
 **Mapping** 
