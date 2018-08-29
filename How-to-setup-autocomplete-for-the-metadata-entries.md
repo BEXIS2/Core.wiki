@@ -23,9 +23,9 @@ So the metadata structure and the parties need to map!
 ***
 ### Workflow
 
-* in **manage metadata structure** page all currently installed metadata structures listed
-* for each entry there is a **mapping to system** and **mapping from system** button, click on and open the mapping page
-* one side is the system the other side is the structure, map the parties from the system to elements in our metadata structure
+* In **manage metadata structure** page all currently installed metadata structures listed
+* For each entry there is a **mapping to system** and **mapping from system** button, with this buttons ou open the mapping page.
+* One side is the system the other side is the structure, map the parties from the system to elements in our metadata structure
 
 [more information for mapping here - link to DIM manual]
 
