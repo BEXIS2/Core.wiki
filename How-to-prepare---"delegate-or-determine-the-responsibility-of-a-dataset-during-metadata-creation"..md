@@ -38,7 +38,9 @@
 ![[Example of a owner mapping]](https://github.com/BEXIS2/Documents/blob/master/Images/Wiki/v2.12/DIM/ABCD_owner_mapping.PNG)
 
 ***
-**Entering data in the metadata form for testing**
+### **Entering data in the metadata form for testing**
+
+***
 
 1. Create a dataset with a metadata structure that is prepared with the mapping.
 2. Try to enter a name of a person into the name field of the owner.
