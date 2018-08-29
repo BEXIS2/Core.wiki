@@ -1,4 +1,4 @@
-1. [Could not find a part of the path Modules.Catalog.xml](https://github.com/BEXIS2/Core/wiki/Could-not-find-a-part-of-the-path-Modules.Catalog.xml)
+1. [Could not find a part of the path](https://github.com/BEXIS2/Core/wiki/Could-not-find-a-part-of-the-path-Modules.Catalog.xml)
 2. [3D000: database DATABASE NAME does not exist](https://github.com/BEXIS2/Core/wiki/3D000:-database-DATABASE-NAME-does-not-exist)
 3. [Dieses Projekt verweist auf mindestens ein Nuget Paket, das auf diesem Computer fehlt](https://github.com/BEXIS2/Core/wiki/Dieses-Projekt-verweist-auf-mindestens-ein-Nuget-Paket,-das-auf-diesem-Computer-fehlt)
 4. [No connection could be made because the target maschine actively refused it](https://github.com/BEXIS2/Core/wiki/No-connection-could-be-made-because-the-target-maschine-actively-refused-it)
