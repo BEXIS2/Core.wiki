@@ -38,17 +38,16 @@
 ![[Example of a owner mapping]](https://github.com/BEXIS2/Documents/blob/master/Images/Wiki/v2.12/DIM/ABCD_owner_mapping.PNG)
 
 ***
-### **Entering data in the metadata form for testing**
+### Entering data in the metadata form for testing
 
 ***
 
 1. Create a dataset with a metadata structure that is prepared with the mapping.
 2. Try to enter a name of a person into the name field of the owner.
 3. If there is a party in the system, then a autocomplete should have a selection of persons.
-4. select one person form the autocomplete dropdown.
+4. Select one person form the autocomplete dropdown.
 5. Save the dataset
 
--> test data in database
--> login with the user that you have entered and try to see the data
+The user in the metadata form get the right that are defined in the PartyType.xml.
 
  
