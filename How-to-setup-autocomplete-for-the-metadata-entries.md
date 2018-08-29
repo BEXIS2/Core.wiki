@@ -17,12 +17,20 @@ Import/update the parties
 1. by the first initialization
 1. by update the module bam
 
-If a new metadata structure is imported, the system don´t know what is a person, institute etc. 
+If a new metadata structure is imported, the system doesn´t know what is a person, institute etc. 
 So the metadata structure and the parties need to map!
 
 ***
 ### Workflow
 
+* in **manage metadata structure** page all currently installed metadata structures listed
+* for each entry there is a **mapping to system** and **mapping from system** button, click on and open the mapping page
+* one side is the system the other side is the structure, map the parties from the system to elements in our metadata structure
+
+[more information for mapping here - link to DIM manual]
 
 ***
 ### Test
+
+1. Start to create a dataset and try to enter a party in a mapped field. A dropdown list appears and show a list of possible parties.
+
