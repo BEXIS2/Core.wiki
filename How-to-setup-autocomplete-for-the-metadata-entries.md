@@ -11,7 +11,7 @@
 ### Introduction
 
 The BEXIS 2 there are **parties** to manage all kinds of entities such as people, organizations, projects etc.
-This parties are configureable in a **partyTypes.xml** document in the **workspace/BAM** folder.
+These parties are configurable in a **partyTypes.xml** document in the **workspace/BAM** folder.
 
 Import/update the parties 
 1. by the first initialization
@@ -24,7 +24,7 @@ So the metadata structure and the parties need to map!
 ### Workflow
 
 * In **manage metadata structure** page all currently installed metadata structures listed
-* For each entry there is a **mapping to system** and **mapping from system** button, with this buttons ou open the mapping page.
+* For each entry there is a **mapping to system** and **mapping from system** button, these buttons open the mapping page.
 * One side is the system the other side is the structure, map the parties from the system to elements in our metadata structure
 
 [more information for mapping here - link to DIM manual]
