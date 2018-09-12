@@ -1,1 +1,0 @@
-- [2015](https://github.com/BEXIS2/Core/wiki/3D000:-database-DATABASE-NAME-does-not-exist/ef53a6d819df25bb3b8f3a71c59c42f45a6bbeb6)
