@@ -6,4 +6,6 @@
 
 6. [Tool to compare database schemas](https://github.com/BEXIS2/Core/wiki/Tool-to-compare-database-schemas)
 
+7. [Could not load file or assembly "BExIS.*.Entities" or one of its depenencies. the system cannot find the file specified.](https://github.com/BEXIS2/Core/wiki/Could-not-load-file-or-assembly-%22BExIS.*.Entities%22-or-one-of-its-depenencies.-the-system-cannot-find-the-file-specified.)
+
 
