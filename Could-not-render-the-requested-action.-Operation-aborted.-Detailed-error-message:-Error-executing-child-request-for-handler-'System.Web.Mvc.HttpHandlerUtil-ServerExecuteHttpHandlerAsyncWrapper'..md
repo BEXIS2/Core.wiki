@@ -1,1 +1,1 @@
-TBW
+check in the workspace for each module there must be a file like moduleid.settings.xml
