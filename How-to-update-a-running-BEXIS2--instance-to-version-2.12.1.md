@@ -23,13 +23,21 @@ It is recommended to update a running BEXIS2 instance into the version 2.12.1.
 **Note**: You may avoid copying the _Web.config_ or do the changes inside this file manually.
 2. Compare the workspace of currently running instance with contents of **BEXIS2121_full\BEXIS2121\Workspace**. Copy and paste differences.
 
-
+**Update seed data generation**
+1. Open _~\Workspace\Modules\Modules.Catalog_.
+2. Change the value of _status_ for all modules to **pending**.
+3. Restart the website.
+4. Change the value of _status_ for all modules to **active**.
 
 ***
 ###Test 
 
 **Test Database**
-
 Test of upgrading the database in this point is required.
-Check if the column _Token_ exists in the public table **user**.
+Check if the column _token_ exists in the public table **user**.
 
+**Test Website**
+Restart the website from IIS and run it.
+
+**Test update seed data generation**
+After restarting the website when the modules are in pending, statuses should be changed to _inactive_.
