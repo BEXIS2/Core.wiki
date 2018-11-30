@@ -41,3 +41,6 @@ Restart the website from IIS and run it.
 
 **Test update seed data generation**
 After restarting the website when the modules are in pending, statuses should be changed to _inactive_.
+
+**Test Update website**
+Run the new version and log in normally. 
