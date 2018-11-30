@@ -18,8 +18,7 @@ It is recommended to update a running BEXIS2 instance into the version 2.12.1.
 **Note**: From BEXIS2.11.3 to the version 2.12.1 you need to run the first _Update_Script_2113to212_ and then the _Update_Script_212to2121_.
 5. If the query was successfully executed, run also the last line _COMMIT_.
 
-***
-### Test Database
+**Test Database**
 
 Test of upgrading the database in this point is required.
 Check if the column _Token_ exists in the public table **user**.
