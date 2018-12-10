@@ -8,4 +8,4 @@
 
 7. [Could not load file or assembly "BExIS.*.Entities" or one of its depenencies. the system cannot find the file specified.](https://github.com/BEXIS2/Core/wiki/Could-not-load-file-or-assembly-%22BExIS.*.Entities%22-or-one-of-its-depenencies.-the-system-cannot-find-the-file-specified.)
 
-
+8. [Swagger 500 : {"Message":"An error has occured"}](https://github.com/BEXIS2/Core/wiki/Swagger---500-:-%7B%22Message%22:%22An-error-has-occured%22%7D)
