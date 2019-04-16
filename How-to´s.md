@@ -2,4 +2,4 @@
 
 * [How to setup autocomplete for the metadata entries](https://github.com/BEXIS2/Core/wiki/How-to-setup-autocomplete-for-the-metadata-entries)
 
-*![How to show formatted help text](https://github.com/BEXIS2/Core/wiki/How-to-show-formatted-help-text)
+* [How to show formatted help text](https://github.com/BEXIS2/Core/wiki/How-to-show-formatted-help-text)
