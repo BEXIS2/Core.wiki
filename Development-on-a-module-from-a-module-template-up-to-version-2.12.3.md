@@ -9,27 +9,7 @@ In the current version of BEXIS2 there is a problem if you want to work on a new
 
 2. Open the Global.asax file and add the following lines to the Appliaction_Start().
 
-protected void Application_Start()
-{
-            var tmp = new CustomViewEngine();
- 
-            foreach (var engine in ViewEngines.Engines)
-            {
-                if (engine is RazorViewEngine)
-                {
-                    ((RazorViewEngine)engine).AreaMasterLocationFormats = tmp.AreaMasterLocationFormats;
-                    ((RazorViewEngine)engine).AreaPartialViewLocationFormats = tmp.AreaPartialViewLocationFormats;
-                    ((RazorViewEngine)engine).AreaViewLocationFormats = tmp.AreaViewLocationFormats;
-                }
-            }
- 
- 
-            app = BExIS.App.Bootstrap.Application.GetInstance(RunStage.Production);
-            app.Start(WebApiConfig.Register, true);
- 
-            BundleConfig.RegisterBundles(BundleTable.Bundles);
- 
-}
+
 
 
 3. start program 
