@@ -1,7 +1,10 @@
+### Issue
+
 In the current version of BEXIS2 there is a problem if you want to work on a new module and use the module template for it.
 
 >The problem is that the view search engine of the MVC framework does not find the views anymore because the structure of the projects has changed. To solve this you have to do the following.
 
+### Solution
 
 1. Copy the class "CustomViewEngine" from the appendix into the BEXIS2CODE\Console\BExIS.Web.Shell\Helpers directory & paste the class of the solution.
 
