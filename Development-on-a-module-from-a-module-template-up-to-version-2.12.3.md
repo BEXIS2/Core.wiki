@@ -33,6 +33,7 @@ protected void Application_Start()
 
 
 3. start program 
-![https://github.com/BEXIS2/Documents/blob/master/Images/Wiki/v2.12.3/Obstacles%20for%20Developers/Development%20on%20a%20module%20from%20a%20module%20template%20up%20to%20version%202.12.3/call%20url.png](https://github.com/BEXIS2/Documents/blob/master/Images/Wiki/v2.12.3/Obstacles%20for%20Developers/Development%20on%20a%20module%20from%20a%20module%20template%20up%20to%20version%202.12.3/call%20url.png)
-4. Now you should do the action and get a view back.  
+4. Now you should do the action and get a view back.  [
+[https://github.com/BEXIS2/Documents/blob/master/Images/Wiki/v2.12.3/Obstacles%20for%20Developers/Development%20on%20a%20module%20from%20a%20module%20template%20up%20to%20version%202.12.3/call%20url.png](https://github.com/BEXIS2/Documents/blob/master/Images/Wiki/v2.12.3/Obstacles%20for%20Developers/Development%20on%20a%20module%20from%20a%20module%20template%20up%20to%20version%202.12.3/call%20url.png)
+
 
