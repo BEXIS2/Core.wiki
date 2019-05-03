@@ -11,3 +11,5 @@
 8. [Swagger 500 : {"Message":"An error has occured"}](https://github.com/BEXIS2/Core/wiki/Swagger---500-:-%7B%22Message%22:%22An-error-has-occured%22%7D)
 
 9. [Get a free postsharp license](https://github.com/BEXIS2/Core/wiki/Get-a-free-postsharp-license)
+
+10. [Failed for execute the submitted native query. Reason: '0A000: Functions with result sets are not allowed in CASE](https://github.com/BEXIS2/Core/wiki/Failed-for-execute-the-submitted-native-query.--Reason:-'0A000:-Functions-with-result-sets-are-not-allowed-in-CASE)
