@@ -6,6 +6,6 @@
 
 
 
-# (WIP)
+### just a info but not finished
 
-*[https://github.com/BEXIS2/Core/wiki/How-to-add-a-new-mapping-file-to-the-metadata-structure-manually](https://github.com/BEXIS2/Core/wiki/How-to-add-a-new-mapping-file-to-the-metadata-structure-manually)
+* [https://github.com/BEXIS2/Core/wiki/How-to-add-a-new-mapping-file-to-the-metadata-structure-manually](https://github.com/BEXIS2/Core/wiki/How-to-add-a-new-mapping-file-to-the-metadata-structure-manually)
