@@ -3,3 +3,9 @@
 * [How to setup autocomplete for the metadata entries](https://github.com/BEXIS2/Core/wiki/How-to-setup-autocomplete-for-the-metadata-entries)
 
 * [How to show formatted help text](https://github.com/BEXIS2/Core/wiki/How-to-show-formatted-help-text)
+
+
+
+# (WIP)
+
+*[https://github.com/BEXIS2/Core/wiki/How-to-add-a-new-mapping-file-to-the-metadata-structure-manually](https://github.com/BEXIS2/Core/wiki/How-to-add-a-new-mapping-file-to-the-metadata-structure-manually)
