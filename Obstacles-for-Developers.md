@@ -13,3 +13,5 @@
 9. [Get a free postsharp license](https://github.com/BEXIS2/Core/wiki/Get-a-free-postsharp-license)
 
 10. [Failed for execute the submitted native query. Reason: '0A000: Functions with result sets are not allowed in CASE](https://github.com/BEXIS2/Core/wiki/Failed-for-execute-the-submitted-native-query.--Reason:-'0A000:-Functions-with-result-sets-are-not-allowed-in-CASE)
+
+11. [New Module returns 404 on server](https://github.com/BEXIS2/Core/wiki/New-Module-returns-404-on-server)
