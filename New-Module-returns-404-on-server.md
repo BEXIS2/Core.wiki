@@ -1,0 +1,1 @@
+* To solve the problem delete ASP.NET temporary files folder or just the MVC-ControllerTypeCache.XML under "UserCache".
