@@ -50,7 +50,7 @@ else
        xmlDoc.AppendChild(entity.Extra);
 
        XmlDatasetHelper xmlDatasetHelper = new XmlDatasetHelper();
-       xmlDatasetHelper.AddReferenceToXml(xmlDoc, AttributeNames.name.ToString(), "ddm", AttributeType.parameter.ToString(), "extra/modules/module");
+       xmlDatasetHelper.AddReferenceToXml(xmlDoc, AttributeNames.name.ToString(), "rdb", AttributeType.parameter.ToString(), "extra/modules/module");
 
        entity.Extra = xmlDoc;
 
