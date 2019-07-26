@@ -1,5 +1,3 @@
-# How to register a details view for a entity
-
 To call a separate view from the search for an own entity, you need 2 extensions
 
  1. when installing the entity, the information to which module the entity belongs must be stored. 
