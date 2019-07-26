@@ -1,0 +1,50 @@
+# How to register a details view for a entity
+
+To call a separate view from the search for an own entity, you need 2 extensions
+
+ 1. when installing the entity, the information to which module the entity belongs must be stored. 
+
+
+## Example
+
+````cs
+
+#region create entities
+
+// Entities
+Entity entity = entityManager.Entities.Where(e => e.Name.ToUpperInvariant() == "Sample".ToUpperInvariant()).FirstOrDefault();
+
+if (entity == null)
+{
+    entity = new Entity();
+    entity.Name = "Sample";
+    entity.EntityType = typeof(Dataset);
+    entity.EntityStoreType = typeof(Xml.Helpers.DatasetStore);
+    entity.UseMetadata = true;
+    entity.Securable = true;
+
+    //add to Extra
+
+    XmlDocument xmlDoc = new XmlDocument();
+    XmlDatasetHelper xmlDatasetHelper = new XmlDatasetHelper();
+    xmlDatasetHelper.AddReferenceToXml(xmlDoc, AttributeNames.name.ToString(), "rdb", AttributeType.parameter.ToString(), "extra/modules/module");
+
+    entity.Extra = xmlDoc;
+
+    entityManager.Create(entity);
+}
+
+
+#endregion
+
+````
+
+2. a function for the mode Show must be created in the manifest file.
+
+
+````xml
+<EntityActions>
+    <EntityAction id="showSample" entity="sample" controller="Sample" action="Show" area="Rdb" modus="show"/>
+  </EntityActions>
+
+````
