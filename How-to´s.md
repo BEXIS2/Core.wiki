@@ -4,7 +4,7 @@
 
 * [How to show formatted help text](https://github.com/BEXIS2/Core/wiki/How-to-show-formatted-help-text)
 
-
+* [How to register a details view for e entity](https://github.com/BEXIS2/Core/wiki/How-to-register-a-details-view-for-a-entity)
 
 ### just a info 
 
