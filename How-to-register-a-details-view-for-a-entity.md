@@ -1,6 +1,6 @@
 ### Goal
 
-If there are several entities in the system and they are mapped in the search, the target is to load a different Details View for each entity. 
+If there are several entities in the system and they are mapped in the search, the target is to load a different details view for each entity. 
 
 ### Introduction
 
