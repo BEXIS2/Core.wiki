@@ -1,9 +1,18 @@
-To call a separate view from the search for an own entity, you need 2 extensions
+### Goal
+
+If there are several entities in the system and they are mapped in the search, the target is to load a different Details View for each entity. 
+
+### Introduction
+
+To call a seperate view from the search for an own entity, you need 2 extensions
 
  1. when installing the entity, the information to which module the entity belongs must be stored. 
+ 2. a function for the mode Show must be created in the manifest file.
 
+### Workflow
 
-## Example
+1. when installing the entity, the information to which module the entity belongs must be stored.
+**Example**
 
 ````cs
 
@@ -46,3 +55,9 @@ if (entity == null)
   </EntityActions>
 
 ````
+
+### Test
+
+1. create an object of the entity X
+2. open the search
+3. when you have found the object, open the detail view
