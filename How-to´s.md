@@ -6,6 +6,8 @@
 
 * [How to register a details view for a entity](https://github.com/BEXIS2/Core/wiki/How-to-register-a-details-view-for-a-entity)
 
+* [How to display text areas in the form instead of input fields](https://github.com/BEXIS2/Core/wiki/How-to-display-text-areas-in-the-form-instead-of-input-fields)
+
 ### just a info 
 
 * [https://github.com/BEXIS2/Core/wiki/How-to-add-a-new-mapping-file-to-the-metadata-structure-manually](https://github.com/BEXIS2/Core/wiki/How-to-add-a-new-mapping-file-to-the-metadata-structure-manually)
