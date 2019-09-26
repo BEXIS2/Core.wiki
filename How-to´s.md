@@ -8,6 +8,9 @@
 
 * [How to display text areas in the form instead of input fields](https://github.com/BEXIS2/Core/wiki/How-to-display-text-areas-in-the-form-instead-of-input-fields)
 
+* [How to force an integer field in the form](https://github.com/BEXIS2/Core/wiki/How-to-force-an-integer-field-in-the-form)
+
+
 ### just a info 
 
 * [https://github.com/BEXIS2/Core/wiki/How-to-add-a-new-mapping-file-to-the-metadata-structure-manually](https://github.com/BEXIS2/Core/wiki/How-to-add-a-new-mapping-file-to-the-metadata-structure-manually)
