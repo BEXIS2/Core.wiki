@@ -2,5 +2,5 @@ The XML Data Type **integer** (and all combination like nonnegativeinteger) is m
 
  
 
-To have a field in the form which forces **non negative Integer** use **int** which is mapped to **int32**
+To have a field in the form which forces **non negative Integer** in the BEXIS2 UI use **int** which is mapped to **int32**.
 
