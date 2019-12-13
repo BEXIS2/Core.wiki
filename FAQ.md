@@ -5,6 +5,6 @@ If the macros are not activated, only one line is specified as the data area. If
 
 
 
-## Frage 2
+## Question
 
-> Antwort
+> Answer
