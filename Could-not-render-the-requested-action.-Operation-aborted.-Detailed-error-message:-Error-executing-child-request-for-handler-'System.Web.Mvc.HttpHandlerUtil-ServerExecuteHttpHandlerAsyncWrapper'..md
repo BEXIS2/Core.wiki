@@ -1,1 +1,10 @@
-check in the workspace for each module there must be a file like moduleid.settings.xml
+check in the workspace for each module there must be a file like moduleid.settings.xml (e.g. Dim.Settings.xml)
+
+```XML
+<?xml version="1.0" encoding="utf-8"?>
+<settings>
+  <entry key="help" value="https://github.com/BEXIS2/Documents/blob/2.13/Manuals/DIM/Manual.md" type="String"/>
+  <entry key="key2" value="value2" type="String"/>
+  <entry key="key3" value="21" type="Int16"/>
+</settings>
+```
