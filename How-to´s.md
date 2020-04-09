@@ -10,6 +10,8 @@
 
 * [How to force an integer field in the form](https://github.com/BEXIS2/Core/wiki/How-to-force-an-integer-field-in-the-form)
 
+### Examples
+
 * [Examples for Regex](https://github.com/BEXIS2/Core/wiki/RegEx)
 
 ### just a info 
