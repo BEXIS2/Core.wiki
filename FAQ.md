@@ -5,6 +5,9 @@ If the macros are not activated, only one line is specified as the data area. If
 
 
 
-## Question
+## Are there examples of Regex?
 
-> Answer
+|  Name | RegEx| Example| Result 
+|---|---|---|---
+| First & Middle Name|   | Max-Max Mustermann, Max Max Mustermann, Max Mustermann, Musterman, Max Max  | Max-Max, Max Max, Max
+|  LastName |  | Max-Max Mustermann, Max Max Mustermann, Max Mustermann  |  Mustermann
