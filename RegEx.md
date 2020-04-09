@@ -1,9 +1,6 @@
-# Are there examples of Regex?
-## Examples
+# Examples
 
----
-
-### First & Middle Name
+## First & Middle Name
 
 ([A-Za-z]*( |-|)[A-Za-z]*[ ]) 
 
@@ -14,7 +11,7 @@ Max-Max Mustermann, Max Max Mustermann, Max Mustermann, Musterman, Max Max
 Max-Max, Max Max, Max
 
 ---
-### LastName
+## LastName
 ([A-Za-z]*$)|([A-Za-z]*,) 
 
 **Examples** :
