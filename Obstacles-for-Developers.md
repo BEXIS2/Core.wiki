@@ -17,3 +17,5 @@
 11. [New Module returns 404 on server](https://github.com/BEXIS2/Core/wiki/New-Module-returns-404-on-server)
 
 12. [Primary data with date cannot be uploaded even though validation was successful](https://github.com/BEXIS2/Core/wiki/Primary-data-with-date-cannot-be-uploaded-even-though-validation-was-successful)
+
+13. [PostgreSQL@Ubuntu](https://github.com/BEXIS2/Core/wiki/PostgreSQL@Ubuntu)
