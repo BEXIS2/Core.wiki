@@ -16,7 +16,7 @@
 
 * [How to delete a Tabular Data (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-delete-a-Tabular-Data-(in-DB))
 
-* [How to change selected Data Structure](https://github.com/BEXIS2/Core/wiki/How-to-change-selected-Data-Structure)
+* [How to change selected Data Structure (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-change-selected-Data-Structure-(in-DB))
 
 ### Examples
 
