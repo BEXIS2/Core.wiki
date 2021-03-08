@@ -27,4 +27,4 @@ _Table datasets_
 
 _Update Materialized View_
 * Delete related materialized view
-* Click on "sync" under _Manage Datasets_
+* Click on "sync" under _Manage Datasets_ to create a new view referencing the new variable Ids
