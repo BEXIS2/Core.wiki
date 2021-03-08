@@ -10,6 +10,7 @@
 
 * [How to force an integer field in the form](https://github.com/BEXIS2/Core/wiki/How-to-force-an-integer-field-in-the-form)
 
+* [How to change dataset from checkedOut to checkedIn (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-change-dataset-from-checkedOut-to-checkedIn-(in-DB))
 ### Examples
 
 * [Examples for Regex](https://github.com/BEXIS2/Core/wiki/RegEx)
