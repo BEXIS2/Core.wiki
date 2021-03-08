@@ -15,6 +15,9 @@
 * [How to delete a Metadata version (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-delete-a-Metadata-version-(in-DB))
 
 * [How to delete a Tabular Data (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-delete-a-Tabular-Data-(in-DB))
+
+* [How to change selected Data Structure](https://github.com/BEXIS2/Core/wiki/How-to-change-selected-Data-Structure)
+
 ### Examples
 
 * [Examples for Regex](https://github.com/BEXIS2/Core/wiki/RegEx)
