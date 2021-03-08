@@ -12,3 +12,6 @@ _Table mvDATSETID_
 
 _Table datatuples_
 * Delete collected IDs 
+
+_Update materialized view_
+* Click on "snyc" under _Manage Datasets_
