@@ -18,6 +18,8 @@
 
 * [How to change selected Data Structure (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-change-selected-Data-Structure-(in-DB))
 
+* [How to update Metadata without new version (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-update-Metadata-without-new-version-(in-DB))
+
 ### Examples
 
 * [Examples for Regex](https://github.com/BEXIS2/Core/wiki/RegEx)
