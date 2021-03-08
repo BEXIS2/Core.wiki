@@ -20,6 +20,8 @@
 
 * [How to update Metadata without new version (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-update-Metadata-without-new-version-(in-DB))
 
+* [How to delete Duplicates (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-delete-Duplicates-(in-DB))
+
 ### Examples
 
 * [Examples for Regex](https://github.com/BEXIS2/Core/wiki/RegEx)
