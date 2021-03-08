@@ -8,7 +8,7 @@ _Table datasetversions_
 * Select datasetversion id related to data upload
 
 _Table datatuples_
-* Select affected entries based on datasetversion ID and check if it fits `SELECT * FROM public.datatuples WHERE datasetversionref = '1462'`
+* Select affected entries based on datasetversion ID  `SELECT * FROM public.datatuples WHERE datasetversionref = '1462'`
 * Delete affected entries
 
 # 1b. Delete data _all_
@@ -17,7 +17,7 @@ _Table datasetversions_
 * Delete affected entries
 
 _Table datatupleverions_
-* Select affected entries based on datasetversion ID and check if it fits `SELECT * FROM public.datatuples WHERE datasetversionref = '1462'`
+* Select affected entries based on datasetversion ID  `SELECT * FROM public.datatuples WHERE datasetversionref = '1462'`
 * Check if results is as expected
 * Delete affected entries
 
