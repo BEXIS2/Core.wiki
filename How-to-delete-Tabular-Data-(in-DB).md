@@ -11,6 +11,9 @@ _Table datatuples_
 * Select affected entries based on datasetversion ID  `SELECT * FROM public.datatuples WHERE datasetversionref = '1462'`
 * Delete affected entries
 
+_Materialized view_
+* Delete related materialized view
+
 # 1b. Delete data _all_
 _Table datasetversions_
 * Select all datasetversion ids related to all data upload/update
@@ -25,6 +28,9 @@ _Table datatuples_
 * Select affected entries based on datasetversion ID and check if it fits `SELECT * FROM public.datatuples WHERE datasetversionref = '1462'`
 * Check if results is as expected
 * Delete affected entries
+
+_Materialized view_
+* Delete related materialized view
 
 # 2. Delete dataset version(s)
 * Decide if the version info should / can be kept or should be deleted
