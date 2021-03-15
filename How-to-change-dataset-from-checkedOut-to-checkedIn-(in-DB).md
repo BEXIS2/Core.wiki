@@ -20,7 +20,7 @@ _Table datasetversions_
 * Filter by Dataset ID:
 `SELECT * FROM datasetversions WHERE datasetref = '2349' ORDER BY id DESC;`
 
-_Table contentdescriptors (necessary if files have been uploaded)_
+_Table contentdescriptors (necessary if files have been uploaded in a previous step)_
 * `SELECT * FROM contentdescriptors WHERE datasetversionref in (newestest / 2nd newested datsetversion ID)`
 	If content is identical, delete all entries referring to the newest datasetversion id
 
