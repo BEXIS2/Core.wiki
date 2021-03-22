@@ -28,17 +28,26 @@ const cfg = {
 
   // file name of the source file
   const filename = Path.parse( cfg.source ).base;
-console.log(filename);
+
+  // print source file
+  console.log(filename);
+
   // find all occurrences of the source file within target and its subfolders
   const files = await Glob( `**/${filename}`, { cwd: cfg.target } );
-console.log(files);
+
+  // print found file list
+  console.log(files);
+
   // replace all found files by source
   for( const file of files ) {
     const target = Path.join( cfg.target, file );
     await Fs.copyFile( cfg.source, target );
+   
+    // print replaced files
     console.log( `replaced ${target}` );
   }
 
+// print error
 })().catch( (e) => console.log(e) );
 
 ```
