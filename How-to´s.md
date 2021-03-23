@@ -21,6 +21,7 @@
 * [How to update Metadata without new version (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-update-Metadata-without-new-version-(in-DB))
 
 * [How to delete Duplicates (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-delete-Duplicates-(in-DB))
+* [](https://github.com/BEXIS2/Core/wiki/How-to-replace-single-DLLs-on-the-server)
 
 ### Examples
 
