@@ -24,6 +24,8 @@
 
 * [How to replace single DLLs on the server](https://github.com/BEXIS2/Core/wiki/How-to-replace-single-DLLs-on-the-server)
 
+* [How to change a unit (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-change-a-unit-(in-DB))
+
 ### Examples
 
 * [Examples for Regex](https://github.com/BEXIS2/Core/wiki/RegEx)
