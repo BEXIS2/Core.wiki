@@ -10,6 +10,8 @@
 
 * [How to force an integer field in the form](https://github.com/BEXIS2/Core/wiki/How-to-force-an-integer-field-in-the-form)
 
+* [How to install a new module](https://github.com/BEXIS2/Core/wiki/How-to-install-a-new-module)
+
 * [How to change dataset from checkedOut to checkedIn (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-change-dataset-from-checkedOut-to-checkedIn-(in-DB))
 
 * [How to delete a Metadata version (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-delete-a-Metadata-version-(in-DB))
