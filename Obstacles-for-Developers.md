@@ -19,3 +19,5 @@
 12. [Primary data with date cannot be uploaded even though validation was successful](https://github.com/BEXIS2/Core/wiki/Primary-data-with-date-cannot-be-uploaded-even-though-validation-was-successful)
 
 13. [PostgreSQL@Ubuntu](https://github.com/BEXIS2/Core/wiki/PostgreSQL@Ubuntu)
+
+14. [Der Pfad konnte nicht zugeordnet werden - The-path could not be assigned](https://github.com/BEXIS2/Core/wiki/Der-Pfad---konnte-nicht-zugeordnet-werden---The-path---could-not-be-assigned)
