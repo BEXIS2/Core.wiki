@@ -28,7 +28,7 @@ e.g. in the metadata form, there is an owner defined. Entered users should get o
 **Mapping** 
 >For each metadata structure there must be a mapping between the person or person type in the metadata structure with the party type for a person in the system. For the initial metadata structures the mapping exists but for a new one, the mapping needs to be done.
 
-[How to Map -> Link to Manual ...]
+[How to Map](https://github.com/BEXIS2/Documents/blob/master/Manuals/DIM/Manual.md) 
 
 [Example for the ABCD Schema]
 
