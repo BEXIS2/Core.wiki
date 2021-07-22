@@ -29,9 +29,10 @@ _Table Datasetversions_
 # Delete Dataset version
 
 Check if data has been uploaded (see above).  
+
 If data has been uploaded, the question is, if the latest upload created new versions of existing data (append or edit?). If yes, removing versions will be a difficult task. If no, then the data tuples need to be deleted. Please speak to the BEXIS2 developers first about it.
 
-If no data has been uploaded:
+If no data has been uploaded:  
 
 _Table datasets_ 
 * Set status to „2“
