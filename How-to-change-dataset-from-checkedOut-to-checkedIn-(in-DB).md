@@ -16,7 +16,7 @@ If the SELECT gives a result, data has been uploaded.
 
 _Data versions check on primary data_
 * Identify datasetVersion-IDs as described above
-* Use them on the primary data versions
+* Use them on the primary data versions  
 `SELECT * FROM public.datatupleversions where actingdatasetversionref in (datasetVersion-IDs)`
 
 # Keep Dataset version
@@ -26,7 +26,7 @@ _Table Datasets_
 * remove name from “checkoutuser”
 
 _Table Datasetversions_
-* Filter by Dataset ID:
+* Filter by Dataset ID:  
 `SELECT * FROM public.datasetversions WHERE datasetref = 'dataset-ID' ORDER BY id DESC;`
 * Set status 2
 
@@ -43,7 +43,7 @@ the question is, if the latest upload created new versions of existing data (app
 * If no
   * The data tuples needs to be deleted. 
   * Identify the tuples which needs to be removed (see checks above). 
-  * Delete it with the statement below, here with an additional constraint example
+  * Delete it with the statement below, here with an additional constraint example  
 `DELETE FROM public.datatuples WHERE datasetversionref in (datasetVersion-ID) and values like '%2019%'`
 
 
