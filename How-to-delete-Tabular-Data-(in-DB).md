@@ -2,6 +2,18 @@
 1. **Important**: **_Do not_** change or delete directly in the database **_without a current backup_**!
 2. **Important**: Only works for **all** uploads **or** the **first and only** upload
 
+# 0. Move to trash
+* ensure a _trash_ dataset id exists (e.g. create a dataset with ID 1, without any datasetversions)
+
+_Table datasetversions_
+* Filter by datasetref (dataset ID)
+* Search for datasetverions related to data upload (column m_comment: Data)
+* Change datasetref to _trash_ id
+
+_Materialized Views_
+* Search for associated View: Drop / Delete
+
+
 # 1a. Delete data _first and only_
 
 _Table datasetversions_
