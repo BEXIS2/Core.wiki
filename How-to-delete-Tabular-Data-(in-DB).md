@@ -3,11 +3,12 @@
 2. **Important**: Only works for **all** uploads **or** the **first and only** upload
 
 # 0. Move to trash
-* ensure a _trash_ dataset id exists (e.g. create a dataset with ID 1, without any datasetversions)
+* ensure a _trash_ dataset id exists (e.g. create a dataset with ID 1, without any dataset versions)
+* ensure to empty the trash regularly (1b)
 
 _Table datasetversions_
 * Filter by datasetref (dataset ID)
-* Search for datasetverions related to data upload (column m_comment: Data)
+* Search for dataset versions related to data upload (column m_comment: Data)
 * Change datasetref to _trash_ id
 
 _Materialized Views_
