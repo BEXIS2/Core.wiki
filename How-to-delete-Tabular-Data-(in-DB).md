@@ -10,9 +10,10 @@ _Table datasetversions_
 * Filter by datasetref (dataset ID)
 * Search for dataset versions related to data upload (column m_comment: Data)
 * Change datasetref to _trash_ id
+* Set the status of the new latest version from 0 to 2
 
 _Materialized Views_
-* Search for associated View: Drop / Delete
+* Search for associated View: Drop / Delete 
 
 
 # 1a. Delete data _first and only_
@@ -36,6 +37,7 @@ _Table datatupleverions_
 * Select affected entries based on datasetversion ID  `SELECT * FROM public.datatuples WHERE datasetversionref = '1462'`
 * Check if results is as expected
 * Delete affected entries
+* Set the status of the new latest version from 0 to 2
 
 _Table datatuples_
 * Select affected entries based on datasetversion ID and check if it fits `SELECT * FROM public.datatuples WHERE datasetversionref = '1462'`
@@ -49,4 +51,5 @@ _Materialized view_
 * Decide if the version info should / can be kept or should be deleted
   * Keep: Be aware, that going back in history will show an empty result for the version related to the upload
   * Remove: follow instruction delete metadata version (https://github.com/BEXIS2/Core/wiki/How-to-delete-a-Metadata-version-(in-DB))
+
 
