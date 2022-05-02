@@ -28,6 +28,8 @@
 
 * [How to change a unit (in DB)](https://github.com/BEXIS2/Core/wiki/How-to-change-a-unit-(in-DB))
 
+* [How to update an unstructured dataset with a bunch of (large) files?](https://github.com/BEXIS2/Core/wiki/How-to-update-an-unstructured-dataset-with-a-bunch-of-(large)-files%3F)
+
 ### Examples
 
 * [Examples for Regex](https://github.com/BEXIS2/Core/wiki/RegEx)
