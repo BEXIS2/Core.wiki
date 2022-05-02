@@ -32,7 +32,7 @@ Optionally, go to the table "datasetversions" and change the field "changedescri
 
 ### PowerShell Script for SQL INSERT statements
 
-> *The script is related to the file "script.ps1".*
+Please copy & paste the following content and save it as a "*.ps1" (PowerShell Script) file on the server.
 
 ``` Powershell
 # replace it with the actual dataset id
