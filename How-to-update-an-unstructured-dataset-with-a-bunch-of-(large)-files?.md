@@ -20,13 +20,13 @@ Please do following steps for a dataset update:
 6. Copy & paste all sql statements into a new query tool windows within pgAdmin.
 7. Execute the sql statements (INSERTs).
 
-| ![bexis2_001.png](./bexis2_001.png) |
+| ![7b1bc4ce-6964-494e-89b6-4469937c5ab4.png.png](https://github.com/BEXIS2/Documents/blob/master/Images/Wiki/7b1bc4ce-6964-494e-89b6-4469937c5ab4.png) |
 | :-- |
 | *pgAdmin* |
 
 Optionally, go to the table "datasetversions" and change the field "changedescription" to a proper description.
 
-| ![bexis2_002.png](./bexis2_002.png) |
+| ![3364f515-4b2a-4c38-800a-0cf1efc6cf77.png](https://github.com/BEXIS2/Documents/blob/master/Images/Wiki/3364f515-4b2a-4c38-800a-0cf1efc6cf77.png) |
 | :-- |
 | *pgAdmin* |
 
