@@ -10,4 +10,10 @@
 
 ## Error Message
 
-> Explanation and/or description to fix that issue
+### Issue
+
+> issue to describe
+
+### Solution
+
+> potential fix, workaround, etc...
