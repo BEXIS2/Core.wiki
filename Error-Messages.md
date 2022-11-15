@@ -16,5 +16,5 @@
 
 ### Solution
 
-- reset app.config and reinstall nuget packages
-- may System.Threading.Tasks.Extensions is missing
+> - reset app.config and reinstall nuget packages
+> - may System.Threading.Tasks.Extensions is missing
