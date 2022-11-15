@@ -12,8 +12,9 @@
 
 ### Issue
 
-> issue to describe
+> Newtonsoft 6.0.0 is missing
 
 ### Solution
 
-> potential fix, workaround, etc...
+- reset app.config and reinstall nuget packages
+- may System.Threading.Tasks.Extensions is missing
