@@ -10,9 +10,9 @@
 
 ## Error Message
 
-### Issue
+### Newtonsoft.Json 6.0.0 is missing
 
-> Newtonsoft 6.0.0 is missing
+> Tests in a test project fail because of a false newtonsoft json version
 
 ### Solution
 
