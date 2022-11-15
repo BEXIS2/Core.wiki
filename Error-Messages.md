@@ -8,9 +8,9 @@
 
 > The system is throwing that exception before execution of that potential dangerous request. This is more like a warning, that the system detected such request. There is no generic solution for that, but if you detect more of such requests from same/similar IPs, try to block them with help of a firewall. This prevents to get upcoming dangerous requests from those IPs anymore.
 
-## Error Message
+## Newtonsoft.Json 6.0.0 is missing
 
-### Newtonsoft.Json 6.0.0 is missing
+### Issue
 
 > Tests in a test project fail because of a false newtonsoft json version
 
