@@ -6,10 +6,6 @@ BEXIS2 supports different versions of PostgreSQL (version >= 9). However, approp
 
 Based on the version of PostgreSQL you have installed, different settings need to be done. Please check out the following ones.
 
-### Password Encryption Method
-
-tba
-
 ### Locale and Formatting
 
 In most cases, the "datestyle" type set within your PostgreSQL instance might be wrong. So please do the following steps to either ensure you have the correct type or change it accordingly.
@@ -19,3 +15,7 @@ In most cases, the "datestyle" type set within your PostgreSQL instance might be
 3. Independent of the current value next to the property, change the whole line to `datestyle = 'iso, dmy'`.
 4. Save the file
 5. Restart PostgreSQL on your machine. If you do not know how to restart the service, just restart the whole machine.
+
+### Password Encryption Method
+
+tba
